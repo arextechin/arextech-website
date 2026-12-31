@@ -25,7 +25,7 @@ import {
 
 import "./Hero.css";
 
-const LOGO = "/arextech-logo.png";
+const LOGO = "/arextech-loge.png";
 
 gsap.registerPlugin();
 
